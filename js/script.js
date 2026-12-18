@@ -2,27 +2,108 @@ $(document).ready(() => {
     "use strict";
     // console.info("Glavna skripta je pokrenuta.");
     const Url = { CDN: ["https://cdn.jsdelivr.net/", "https://cdnjs.cloudflare.com/"], Badges: ["https://img.shields.io/", "https://badgen.net/"], GitHub: ["pages.github.com", "https://github.com/", "https://gist.githubusercontent.com/", "https://github.githubassets.com"] };
+    const Version = { Bootstrap: "4.6.2", jQuery: "3.8.0", ChartJS: "2.9.4", FlagIcons: "7.9.0" };
     // const scripts = document.scripts;
     $("head").each((_, e) => {
         $(e).prepend($("<meta>").attr({ "name": "mobile-web-app-capable", "content": "yes" }), $("<meta>").attr({ "name": "apple-mobile-web-app-capable", "content": "yes" }), $("<meta>").attr({ "name": "MSThemeCompatible", "content": "yes" }), $("<meta>").attr({ "http-equiv": "cleartype", "content": "on" }), $("<meta>").attr({ "http-equiv": "x-dns-prefetch-control", "content": "on" }), $("<meta>").attr({ "http-equiv": "Cache-control", "content": "no-cache" }), $("<meta>").attr({ "http-equiv": "Pragma", "content": "no-cache" }), $("<meta>").attr({ "http-equiv": "Expires", "content": "-1" }));
         $(e).prepend($("<meta>").attr({ "name": "author", "content": "Baleševi&#263; Sr&#273;an, srdjan.b%40teol.net" }), $("<meta>").attr({ "name": "reply-to", "content": "srdjan.balesevic%40yahoo.com" }), $("<meta>").attr({ "name": "language", "content": "sr" }), $("<meta>").attr({ "name": "host", "content": Url.GitHub[0] }), $("<meta>").attr({ "name": "geo.region", "content": "BA-SRP" }), $("<meta>").attr({ "name": "geo.placename", "content": "Добој" }), $("<meta>").attr({ "name": "twitter:creator", "content": "@BaleshSrle" }), $("<meta>").attr({ "name": "twitter:site", "content": "@BaleshSrle" }));
-        $(e).append($("<link>").attr({ "rel": "stylesheet", "href": Url.CDN[0] + "npm/flag-icons/css/flag-icons.min.css", "crossorigin": "anonymous" }).one("error", function () { this.href = Url.CDN[1] + "ajax/libs/flag-icons/7.5.0/css/flag-icons.min.css" }), $("<link>").attr({ "rel": "dns-prefetch", "href": Url.CDN[0] }), $("<link>").attr({ "rel": "dns-prefetch", "href": Url.GitHub[3] }), $("<link>").attr({ "rel": "preconnect", "href": Url.CDN[0], "crossorigin": "anonymous" }), $("<link>").attr({ "rel": "preconnect", "href": Url.GitHub[3], "crossorigin": "anonymous" }), $("<link>").attr({ "rel": "prefetch", "href": Url.Badges[0] }).on("error", function () { this.href = Url.Badges[1] }));
+        $(e).append($("<link>").attr({ "rel": "stylesheet", "href": Url.CDN[0] + "npm/flag-icons@" + parseInt(Version.FlagIcons, 10) + "/css/flag-icons.min.css", "crossorigin": "anonymous" }).one("error", function () { this.href = Url.CDN[1] + "ajax/libs/flag-icons/" + Version.FlagIcons + "/css/flag-icons.min.css" }), $("<link>").attr({ "rel": "dns-prefetch", "href": Url.CDN[0] }), $("<link>").attr({ "rel": "dns-prefetch", "href": Url.GitHub[3] }), $("<link>").attr({ "rel": "preconnect", "href": Url.CDN[0], "crossorigin": "anonymous" }), $("<link>").attr({ "rel": "preconnect", "href": Url.GitHub[3], "crossorigin": "anonymous" }), $("<link>").attr({ "rel": "prefetch", "href": Url.Badges[0] }).on("error", function () { this.href = Url.Badges[1] }));
         //$(e).children("script:lt(2)").attr("crossorigin", "anonymous");
-        $(e).children("script[src*='jquery@3'],script[src*='3.7.1']").attr("crossorigin", "anonymous").after($.getScript(Url.CDN[0] + "npm/jquery-migrate@4/dist/jquery-migrate.min.js").fail((jqxhr, settings, exceptions) => { $.getScript(Url.CDN[1] + "ajax/libs/jquery-migrate/4.0.2/jquery-migrate.min.js") }), $.getScript(Url.CDN[0] + "npm/bootstrap@4/dist/js/bootstrap.bundle.min.js").fail((jqxhr, settings, exceptions) => { $.getScript(Url.CDN[1] + "ajax/libs/bootstrap/4.6.2/js/bootstrap.bundle.min.js"); }), $.getScript(Url.CDN[0] + "npm/chart.js@2/dist/Chart.min.js").fail((jqxhr, settings, exceptions) => { $.getScript(Url.CDN[1] + "ajax/libs/Chart.js/2.9.4/Chart.min.js"); }));
+        $(e).children("script[src*='jquery@" + parseInt(Version.jQuery, 10) + "'],script[src*='" + Version.jQuery + "']").attr("crossorigin", "anonymous").after($.getScript(Url.CDN[0] + "npm/bootstrap@" + parseInt(Version.Bootstrap, 10) + "/dist/js/bootstrap.bundle.min.js").fail((jqxhr, settings, exceptions) => { $.getScript(Url.CDN[1] + "ajax/libs/bootstrap/" + Version.Bootstrap + "/js/bootstrap.bundle.min.js"); }), $.getScript(Url.CDN[0] + "npm/chart.js@" + parseInt(Version.ChartJS, 10) + "/dist/Chart.min.js").fail((jqxhr, settings, exceptions) => { $.getScript(Url.CDN[1] + "ajax/libs/Chart.js/" + Version.ChartJS + "/Chart.min.js"); }));
     });
-    $("<link>").attr({ "rel": "stylesheet", "href": Url.CDN[0] + "npm/bootstrap@4/dist/css/bootstrap.min.css", "crossorigin": "anonymous" }).one("error", function () { this.href = Url.CDN[1] + "ajax/libs/bootstrap/4.6.2/css/bootstrap.min.css" }).insertAfter("meta:last");
+    $("<link>").attr({ "rel": "stylesheet", "href": Url.CDN[0] + "npm/bootstrap@" + parseInt(Version.Bootstrap, 10) + "/dist/css/bootstrap.min.css", "crossorigin": "anonymous" }).one("error", function () { this.href = Url.CDN[1] + "ajax/libs/bootstrap/" + Version.Bootstrap + "/css/bootstrap.min.css" }).insertAfter("meta:last");
     //$("body").css("background", "url('https://upload.wikimedia.org/wikipedia/sr/6/68/Saobra%C4%87ajni_fakultet_Doboj.png') right bottom / 200px no-repeat fixed padding-box padding-box");
-    $("body").css("background", "url('https://sf.ues.rs.ba/cir/wp-content/uploads/2024/04/LogoPng.png') right bottom / 200px no-repeat fixed padding-box padding-box");
-    $("div.container-fluid").addClass("p-3")
-    $("h2").each(function () {
-        $(this).parent("div.card-header").addClass("py-2");
-        $(this).children("button").each(function (i) {
-            $("h2").children("button").attr({ "type": "button", "data-toggle": "collapse", "aria-controls": $("h2 > button").eq(i).attr("data-target").replace("#", "") })
-        }).addClass("btn btn-link btn-block text-left");
-    }).addClass("mb-0");
-    $("div.collapse").each(function (i) {
-        $(this).attr({ "id": $("h2 > button").eq(i).attr("data-target").replace("#", ""), "aria-labelledby": $(this).prev().attr("id"), "data-parent": "#" + $("div.accordion").attr("id") });
-    });
+    $(":root").attr("lang", "sr").children("body").css("background", "url('https://sf.ues.rs.ba/cir/wp-content/uploads/2024/04/LogoPng.png') right bottom / 200px no-repeat fixed padding-box padding-box").children("div").addClass("container-fluid p-3");
+    $("div.card").wrapAll($("<div></div>").addClass("accordion").attr("id", "accordionApp"));
+    $("form:last").on("input", function () {
+        let Q1 = Number($("input#Q1").val());
+        let Q2 = Number($("input#Q2").val());
+        let Q3 = Number($("input#Q3").val());
+        let P1x = Number($("input#P1x").val());
+        let P2x = Number($("input#P2x").val());
+        let P3x = Number($("input#P3x").val());
+        let Sx = Number($("input#Sx").val());
+        let P1y = Number($("input#P1y").val());
+        let P2y = Number($("input#P2y").val());
+        let P3y = Number($("input#P3y").val());
+        let Sy = Number($("input#Sy").val());
+        let Sox = ((P1x * Q1) + (P2x * Q2) + (P3x * Q3)) / (Q1 + Q2 + Q3);
+        $("output[name='Sox']").text(Sox.toFixed());
+        let Soy = ((P1y * Q1) + (P2y * Q2) + (P3y * Q3)) / (Q1 + Q2 + Q3);
+        $("output[name='Soy']").text(Soy.toFixed());
+        let r1 = Math.sqrt(((P1x - Sx) ** 2) + ((P1y - Sy) ** 2));
+        $("output[name='r1']").text(r1.toFixed(2));
+        let r2 = Math.sqrt(((P2x - Sx) ** 2) + ((P2y - Sy) ** 2));
+        $("output[name='r2']").text(r2.toFixed(2));
+        let r3 = Math.sqrt(((P3x - Sx) ** 2) + ((P3y - Sy) ** 2));
+        $("output[name='r3']").text(r3.toFixed(2));
+        let ro1 = Math.sqrt(((P1x - Sox) ** 2) + ((P1y - Soy) ** 2));
+        $("output[name='ro1']").text(ro1.toFixed(2));
+        let ro2 = Math.sqrt(((P2x - Sox) ** 2) + ((P2y - Soy) ** 2));
+        $("output[name='ro2']").text(ro2.toFixed(2));
+        let ro3 = Math.sqrt(((P3x - Sox) ** 2) + ((P3y - Soy) ** 2));
+        $("output[name='ro3']").text(ro3.toFixed(2));
+        let A1 = r1 * Q1;
+        $("output[name='A1']").text(A1.toFixed(2));
+        let A2 = r2 * Q2;
+        $("output[name='A2']").text(A2.toFixed(2));
+        let A3 = r3 * Q3;
+        $("output[name='A3']").text(A3.toFixed(2));
+        let As = A1 + A2 + A3;
+        $("output[name='As']").text(As.toFixed(2));
+        let Ao1 = ro1 * Q1;
+        $("output[name='Ao1']").text(Ao1.toFixed(2));
+        let Ao2 = ro2 * Q2;
+        $("output[name='Ao2']").text(Ao2.toFixed(2));
+        let Ao3 = ro3 * Q3;
+        $("output[name='Ao3']").text(Ao3.toFixed(2));
+        let Ao = Ao1 + Ao2 + Ao3;
+        $("output[name='Ao']").text(Ao.toFixed(2));
+        let rezTransRada = As - Ao;
+        $("output#razlikaTranspRada").attr("name", $("output:last").attr("id")).text(rezTransRada.toFixed(2));
+
+        const xyValues = [
+            { x: P1x, y: P1y },
+            { x: P2x, y: P2y },
+            { x: P3x, y: P3y },
+            { x: Sx, y: Sy },
+            { x: Sox, y: Soy }
+        ];
+        const arrayX = [P1x, P2x, P3x, Sx, Sox];
+        const arrayY = [P1y, P2y, P3y, Sy, Soy];
+        const maxX = Math.max(...arrayX);
+        const maxY = Math.max(...arrayY);
+        new Chart("myChart", {
+            type: "scatter",
+            data: {
+                datasets: [{
+                    pointRadius: 4,
+                    //pointBackgroundColor: "rgb(0,0,255)",
+                    pointBackgroundColor: ["#0000ff", "#0000ff", "#0000ff", "#000000", "#ff0000"],
+                    data: xyValues
+                }]
+            },
+            options: {
+                responsive: true,
+                legend: { display: false },
+                scales: {
+                    xAxes: [{ ticks: { min: 0, max: maxX + 10 } }],
+                    yAxes: [{ ticks: { min: 0, max: maxY + 10 } }],
+                }
+            }
+        });
+    }).wrap($("<div></div>").addClass("card-body"));
+    $("div.card-header button").each((i, e) => {
+        const $cardHeaderBtn = $(e);
+        $cardHeaderBtn.attr({ "type": "button", "data-toggle": "collapse", "data-target": "#collapse" + $("div.card-header").eq(i).attr("id"), "aria-controls": "collapse" + $("div.card-header").eq(i).attr("id") });
+        (i !== 0) ? $cardHeaderBtn.addClass("collapsed").attr("aria-expanded", false) : $cardHeaderBtn.attr("aria-expanded", true);
+    }).addClass("btn btn-link btn-block text-left").wrap($("<h2></h2>").addClass("mb-0")).parents("div.card-header").addClass("py-2");
+    $("div.card-body:not(:first)").wrap($("<div></div>").addClass("collapse"));
+    $("div.collapse").each((i, e) => {
+        const $collapse = $(e);
+        (i === 0) ? $collapse.addClass("show") : null;
+        $collapse.attr({ "id": "collapse" + $("div.card-header").eq(i).attr("id"), "aria-labelledby": $("div.card-header").eq(i).attr("id"), "data-parent": "#" + $("div.accordion").attr("id") });
+    })
     $("div#collapseTransportProduce > div.card-body div.col-sm-6:last").append($("<p></p>").attr("id", "rezultat"), $("<p></p>").attr("id", "rezultat2"), $("<p></p>").attr("id", "rezultat3"), $("<p></p>").attr("id", "rezultat4"), $("<p></p>").attr("id", "rezultat5"), $("<p></p>").attr("id", "rezultat6"));
     $("div#collapseADR > div.card-body").append($("<h5></h5>").addClass("pt-3").text("Značenje identifikacionog broja opasnosti"), $("<p></p>").addClass("card-text"), $("<p></p>").addClass("text-muted mb-0").html("&#42;&nbsp;Voda se smije koristiti samo uz odobrenje stručnjaka.<br>Neke opasne materije burno reaguju u kontaktu sa vodom &#40;od ispuštanja otrovnih gasova do samozapaljenja&#41;, zato je potrebno pažljivo rukovanje sa vodom."));
     $("div.card-body:eq(0)").each((_, e) => {
@@ -31,20 +112,18 @@ $(document).ready(() => {
         $(e).find("var").addClass("font-weight-bold px-1");
         $(e).find("span:not(.fi)").addClass("font-italic");
     });
-    $("div.alert").attr("role", "alert");
-    $("div.alert:eq(0)").addClass("alert-primary").append($("<h4></h4>").addClass("alert-heading").text("Napomena"), $("<p></p>").addClass("mb-0").html("Ova kolekcija aplikacija je namjenjena za sve korisnike iz<span class='fi fi-rs align-middle mx-1' title='Srbija'></span>,<span class='fi fi-me align-middle mx-1' title='Crna Gora'></span>,<span class='fi fi-ba align-middle mx-1' title='Bosna i Hercegovina'></span>i<span class='fi fi-hr align-middle mx-1' title='Hrvatska'></span>."));
-    $("div.alert:eq(1)").addClass("alert-info").append($("<h4></h4>").addClass("alert-heading").text("Info"), $("<p></p>").addClass("mb-0").html("Podaci za ovu web aplikaciju su iskorišteni iz skripte <strong>Transport opasnih materija - ADR 2007</strong> čiji su autori Prof. dr Velibor Peulić, dr Radovan Višković, docent i Željko Matoc"));
+    $("div.alert").each((i, e) => {
+        const $alert = $(e); (i === 0) ? $alert.addClass("alert-primary").append($("<h4></h4>").addClass("alert-heading").text("Napomena"), $("<p></p>").addClass("mb-0").html("Ova kolekcija aplikacija je namjenjena za sve korisnike iz<span class='fi fi-rs align-middle mx-1' title='Srbija'></span>,<span class='fi fi-me align-middle mx-1' title='Crna Gora'></span>,<span class='fi fi-ba align-middle mx-1' title='Bosna i Hercegovina'></span>i<span class='fi fi-hr align-middle mx-1' title='Hrvatska'></span>.")) : $alert.addClass("alert-info").append($("<h4></h4>").addClass("alert-heading").text("Info"), $("<p></p>").addClass("mb-0").html("Podaci za ovu web aplikaciju su iskorišteni iz skripte <strong>Transport opasnih materija - ADR 2007</strong> čiji su autori Prof. dr Velibor Peulić, dr Radovan Višković, docent i Željko Matoc"));
+    }).attr("role", "alert");
     $("article").not(":first").prepend($("<hr>").addClass("my-2"));
-    $("figure:eq(0)").addClass("figure text-center").append($("<img>").attr({ "src": "https://api.inpart24.com/uploads/yoofp01b.nze_adr-plate.jpg", "alt": "ADR Listica" }).addClass("figure-img img-fluid my-n3").css("max-height", "200px"), $("<figcaption></figcaption>").addClass("figure-caption text-center font-italic").text("Primjer naranžastog obilježja sa brojem za obilježavanje opasnosti (HIN) i UN brojem")).parent("div").addClass("d-flex justify-content-center");
+    $("figure").addClass("figure text-center").append($("<img>").attr({ "src": "https://api.inpart24.com/uploads/yoofp01b.nze_adr-plate.jpg", "alt": "ADR Listica" }).addClass("figure-img img-fluid my-n3").css("max-height", "200px"), $("<figcaption></figcaption>").addClass("figure-caption text-center font-italic").text("Primjer naranžastog obilježja sa brojem za obilježavanje opasnosti (HIN) i UN brojem")).wrap($("<div></div>").addClass("d-flex justify-content-center"));
     $("div.card-footer").addClass("text-muted py-1").append($("<p></p>").addClass("mb-0 small text-center").html("Ovaj projekat koristi<img alt='Bootstrap Badge'>,<img alt='jQuery Badge'>,<img alt='Chart.js Badge'>preko<img alt='jsDelivr Badge'>CDN servera i hostovan je na<img alt='GitHub Pages Badge'>.<br>HTML kod ove stranice možete vidjeti na<a href='" + Url.GitHub[1] + "BaleshSrle" + location.pathname + "' hreflang='en' target='_blank'><img alt='Static Badge'></a>.<br>&copy; 2019 - " + new Date().getFullYear() + "."));
-    $("img").eq(1).attr("src", Url.Badges[0] + "github/v/release/twbs/bootstrap?filter=v4.*&logo=bootstrap&logoColor=white&label=Bootstrap&color=7952b3").one("error", function () { this.src = Url.Badges[1] + "jsdelivr/v/npm/bootstrap@4?color=7952b3&label=Bootstrap"; });
-    $("img").eq(2).attr("src", Url.Badges[0] + "github/v/release/jquery/jquery?filter=3.*&logo=jquery&logoColor=white&label=jQuery&color=0769ad").one("error", function () { this.src = Url.Badges[1] + "jsdelivr/v/npm/jquery@3?color=0769ad&label=jQuery"; });
-    $("img").eq(3).attr("src", Url.Badges[0] + "github/v/release/chartjs/Chart.js?filter=v2.*&logo=chartdotjs&logoColor=white&label=Chart.js&color=ff6384").one("error", function () { this.src = Url.Badges[1] + "jsdelivr/v/npm/chart.js@2?color=ff6384&label=Chart.js"; });
+    $("img").eq(1).attr("src", Url.Badges[0] + "github/v/release/twbs/bootstrap?filter=v" + parseInt(Version.Bootstrap, 10) + ".*&logo=bootstrap&logoColor=white&label=Bootstrap&color=7952b3").one("error", function () { this.src = Url.Badges[1] + "jsdelivr/v/npm/bootstrap@" + parseInt(Version.Bootstrap, 10) + "?color=7952b3&label=Bootstrap"; });
+    $("img").eq(2).attr("src", Url.Badges[0] + "github/v/release/jquery/jquery?filter=" + parseInt(Version.jQuery, 10) + ".*&logo=jquery&logoColor=white&label=jQuery&color=0769ad").one("error", function () { this.src = Url.Badges[1] + "jsdelivr/v/npm/jquery@" + parseInt(Version.jQuery, 10) + "?color=0769ad&label=jQuery"; });
+    $("img").eq(3).attr("src", Url.Badges[0] + "github/v/release/chartjs/Chart.js?filter=v" + parseInt(Version.ChartJS, 10) + ".*&logo=chartdotjs&logoColor=white&label=Chart.js&color=ff6384").one("error", function () { this.src = Url.Badges[1] + "jsdelivr/v/npm/chart.js@" + parseInt(Version.ChartJS, 10) + "?color=ff6384&label=Chart.js"; });
     $("img").eq(4).attr("src", Url.Badges[0] + "badge/jsDelivr-e84d3d?logo=jsdelivr&logoColor=white&labelColor=555555").one("error", function () { this.src = Url.Badges[1] + "badge/icon/jsDelivr?&color=e84d3d&icon=jsdelivr&label"; });
     $("img").eq(5).attr("src", Url.Badges[0] + "badge/by%20GitHub-181717?logo=githubpages&logoColor=white&logoSize=auto&labelColor=222222");
     $("img").eq(6).attr("src", Url.Badges[0] + "badge/GitHub-181717?logo=github&logoSize=auto&labelColor=555555").one("error", function () { this.src = Url.Badges[1] + "badge/icon/GitHub?color=181717&icon=github&label"; });
-    //scripts[1].onerror = function () { this.src = Url.CDN[1] + "ajax/libs/bootstrap/4.6.2/js/bootstrap.min.js"; }
-    //scripts[2].onerror = function () { this.src = Url.CDN[1] + "ajax/libs/Chart.js/2.9.4/Chart.min.js"; }
     $("img").slice(1).addClass("align-middle px-1");
     /* $("div.input-group").each(function () {
         $(this).children("div").addClass("input-group-prepend");
@@ -147,85 +226,7 @@ $(document).ready(() => {
             const adrHIN = $("#ibo").val();
             $("p.card-text").last().addClass("my-3").html(adrMessage[adrHIN] ?? "");
         });
-    }).addClass("form-control");
-    $("canvas#myChart").addClass("d-block mx-auto w-100").css("max-width", "700px");
-    $("form:eq(2)").on("input", function () {
-        let Q1 = Number($("input#Q1").val());
-        let Q2 = Number($("input#Q2").val());
-        let Q3 = Number($("input#Q3").val());
-        let P1x = Number($("input#P1x").val());
-        let P2x = Number($("input#P2x").val());
-        let P3x = Number($("input#P3x").val());
-        let Sx = Number($("input#Sx").val());
-        let P1y = Number($("input#P1y").val());
-        let P2y = Number($("input#P2y").val());
-        let P3y = Number($("input#P3y").val());
-        let Sy = Number($("input#Sy").val());
-        let Sox = ((P1x * Q1) + (P2x * Q2) + (P3x * Q3)) / (Q1 + Q2 + Q3);
-        $("output[name='Sox']").text(Sox.toFixed());
-        let Soy = ((P1y * Q1) + (P2y * Q2) + (P3y * Q3)) / (Q1 + Q2 + Q3);
-        $("output[name='Soy']").text(Soy.toFixed());
-        let r1 = Math.sqrt(((P1x - Sx) ** 2) + ((P1y - Sy) ** 2));
-        $("output[name='r1']").text(r1.toFixed(2));
-        let r2 = Math.sqrt(((P2x - Sx) ** 2) + ((P2y - Sy) ** 2));
-        $("output[name='r2']").text(r2.toFixed(2));
-        let r3 = Math.sqrt(((P3x - Sx) ** 2) + ((P3y - Sy) ** 2));
-        $("output[name='r3']").text(r3.toFixed(2));
-        let ro1 = Math.sqrt(((P1x - Sox) ** 2) + ((P1y - Soy) ** 2));
-        $("output[name='ro1']").text(ro1.toFixed(2));
-        let ro2 = Math.sqrt(((P2x - Sox) ** 2) + ((P2y - Soy) ** 2));
-        $("output[name='ro2']").text(ro2.toFixed(2));
-        let ro3 = Math.sqrt(((P3x - Sox) ** 2) + ((P3y - Soy) ** 2));
-        $("output[name='ro3']").text(ro3.toFixed(2));
-        let A1 = r1 * Q1;
-        $("output[name='A1']").text(A1.toFixed(2));
-        let A2 = r2 * Q2;
-        $("output[name='A2']").text(A2.toFixed(2));
-        let A3 = r3 * Q3;
-        $("output[name='A3']").text(A3.toFixed(2));
-        let As = A1 + A2 + A3;
-        $("output[name='As']").text(As.toFixed(2));
-        let Ao1 = ro1 * Q1;
-        $("output[name='Ao1']").text(Ao1.toFixed(2));
-        let Ao2 = ro2 * Q2;
-        $("output[name='Ao2']").text(Ao2.toFixed(2));
-        let Ao3 = ro3 * Q3;
-        $("output[name='Ao3']").text(Ao3.toFixed(2));
-        let Ao = Ao1 + Ao2 + Ao3;
-        $("output[name='Ao']").text(Ao.toFixed(2));
-        let rezTransRada = As - Ao;
-        $("output#razlikaTranspRada").attr("name", $("output:last").attr("id")).text(rezTransRada.toFixed(2));
-
-        const xyValues = [
-            { x: P1x, y: P1y },
-            { x: P2x, y: P2y },
-            { x: P3x, y: P3y },
-            { x: Sx, y: Sy },
-            { x: Sox, y: Soy }
-        ];
-        const arrayX = [P1x, P2x, P3x, Sx, Sox];
-        const arrayY = [P1y, P2y, P3y, Sy, Soy];
-        const maxX = Math.max(...arrayX);
-        const maxY = Math.max(...arrayY);
-        new Chart("myChart", {
-            type: "scatter",
-            data: {
-                datasets: [{
-                    pointRadius: 4,
-                    //pointBackgroundColor: "rgb(0,0,255)",
-                    pointBackgroundColor: ["#0000ff", "#0000ff", "#0000ff", "#000000", "#ff0000"],
-                    data: xyValues
-                }]
-            },
-            options: {
-                responsive: true,
-                legend: { display: false },
-                scales: {
-                    xAxes: [{ ticks: { min: 0, max: maxX + 10 } }],
-                    yAxes: [{ ticks: { min: 0, max: maxY + 10 } }],
-                }
-            }
-        });
-    });
+    }).addClass("form-control").wrap($("<form></form>"));
+    $("canvas#myChart").addClass("d-block mx-auto w-100").css({ "max-width": "700px", "height": "80vh" }).wrap($("<div></div>").addClass("col-sm-6"));
     document.normalize();
 });

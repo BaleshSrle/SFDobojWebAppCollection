@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sr">
+<html>
 
 <head>
     <meta charset="UTF-8">
@@ -18,491 +18,474 @@
 </head>
 
 <body>
-    <div class="container-fluid">
-        <div class="accordion" id="accordionApp">
-            <div class="card">
-                <div class="card-header" id="index">
-                    <h2>
-                        <button data-target="#collapseIndex" aria-expanded="true">
-                            Početna
-                        </button>
-                    </h2>
-                </div>
-                <div class="collapse show">
-                    <div class="card-body">
-                        <article>
-                            <p>
-                                Ovaj kolekcija aplikacija je nastala od dva projekta / web aplikacije, koje su nastale u
-                                drugoj polovini 2019. godine.
-                            </p>
-                            <div class="alert"></div>
-                        </article>
-                        <article>
-                            <h5>Izračunavanje potrebne količine sredstva za hlađenje vagona-hladnjače</h5>
-                            <p>
-                                Korištenjem ove aplikacije, možete da izračunate koliko je potrebno suvog leda,
-                                (vodenog)
-                                leda i tečnog azota da bi se transportovala lakokvarljiva roba tokom godine.
-                            </p>
-                            <p>Prilikom korištenja ove aplikacije, sva polja moraju biti popunjena.</p>
-                            <p>
-                                U polja<var>Masa robe</var>i<var>Trajanje prevoza robe u časovima</var>se unose samo
-                                pozitivni cijeli brojevi.
-                            </p>
-                            <p>
-                                U polja<var>Spoljna (vanjska) temperatura</var>i<var>Temperatura proizvoda</var>mogu se,
-                                pored pozitivnih cijelih brojeva, birati i unositi i negativni cijeli brojevi (minimalna
-                                temperatura je definisana na -50 &#8451;, a maksimalna temperatura je definisana na +50
-                                &#8451;).
-                            </p>
-                            <p>
-                                Nije potrebno vršiti pretvaranje fizičkih veličina (npr. <span>sate u minute ili
-                                    sekunde</span> i <span>kilograme u grame</span>).
-                            </p>
-                        </article>
-                        <article>
-                            <h5>ADR - Transport opasnih materija - Identifikacioni brojevi opasnosti i njihova značenja
-                            </h5>
-                            <p>
-                                Korištenjem ove aplikacije, možete da se okvirno informišete o tome koja vrsta opasne
-                                materije se transportuje vozom &#128646;, kamionom &#128666;, kombijem ili nekim drugim
-                                (lakim) dostavnim
-                                vozilom.
-                            </p>
-                            <div class="alert"></div>
-                            <div>
-                                <figure></figure>
-                            </div>
-                            <p>
-                                U polju<var>Izaberite identifikacioni broj opasnosti</var>potrebno je da izaberete neku
-                                od
-                                ponuđenih oznaka, a njeno značenje će odmah biti prikazano.
-                            </p>
-                        </article>
-                        <article>
-                            <h5>Određivanje lokacije skladišta</h5>
-                            <p>
-                                Korištenjem ove aplikacije, možete da izračunate optimizovanu lokaciju skladišta, na
-                                osnovu potrebne količine robe za proizvodnju i lokacije proizvodnih pogona fabrika i
-                                skladišta.
-                            </p>
-                            <p>
-                                U polja<var>Q<sub>1</sub></var>,<var>Q<sub>2</sub></var>i<var>Q<sub>3</sub></var>se
-                                unose
-                                samo pozitivni brojevi.
-                            </p>
-                            <p>
-                                U
-                                polja<var>P<sub>1</sub></var>,<var>P<sub>2</sub></var>,<var>P<sub>3</sub></var>i<var>S</var>se
-                                unose samo pozitivni cijeli brojevi koji predstavljaju koordinate proizvodnih pogona /
-                                fabrika i skladišta.
-                            </p>
-                            <p>
-                                Na osnovu unesenih i dobijenih podataka u tabeli <span
-                                    class="font-weight-bold font-italic">Lokacija na kojima se nalaze fabrike
-                                    P<sub>1</sub>, P<sub>2</sub> i P<sub>3</sub> [m]</span> biće prikazan grafikon sa
-                                označenim lokacijama proizvodnih pogona i skladišta.
-                            </p>
-                        </article>
-                    </div>
-                    <div class="card-footer"></div>
-                </div>
+    <div>
+        <div class="card">
+            <div class="card-header" id="index">
+                <button>
+                    Početna
+                </button>
             </div>
-            <div class="card">
-                <div class="card-header" id="TransportProduce">
-                    <h2>
-                        <button data-target="#collapseTransportProduce" aria-expanded="false">
-                            Izračunavanje potrebne količine sredstva za hlađenje vagona-hladnjače
-                        </button>
-                    </h2>
+            <div class="collapse">
+                <div class="card-body">
+                    <article>
+                        <p>
+                            Ovaj kolekcija aplikacija je nastala od dva projekta / web aplikacije, koje su nastale u
+                            drugoj polovini 2019. godine.
+                        </p>
+                        <div class="alert"></div>
+                    </article>
+                    <article>
+                        <h5>Izračunavanje potrebne količine sredstva za hlađenje vagona-hladnjače</h5>
+                        <p>
+                            Korištenjem ove aplikacije, možete da izračunate koliko je potrebno suvog leda,
+                            (vodenog)
+                            leda i tečnog azota da bi se transportovala lakokvarljiva roba tokom godine.
+                        </p>
+                        <p>Prilikom korištenja ove aplikacije, sva polja moraju biti popunjena.</p>
+                        <p>
+                            U polja<var>Masa robe</var>i<var>Trajanje prevoza robe u časovima</var>se unose samo
+                            pozitivni cijeli brojevi.
+                        </p>
+                        <p>
+                            U polja<var>Spoljna (vanjska) temperatura</var>i<var>Temperatura proizvoda</var>mogu se,
+                            pored pozitivnih cijelih brojeva, birati i unositi i negativni cijeli brojevi (minimalna
+                            temperatura je definisana na -50 &#8451;, a maksimalna temperatura je definisana na +50
+                            &#8451;).
+                        </p>
+                        <p>
+                            Nije potrebno vršiti pretvaranje fizičkih veličina (npr. <span>sate u minute ili
+                                sekunde</span> i <span>kilograme u grame</span>).
+                        </p>
+                    </article>
+                    <article>
+                        <h5>ADR - Transport opasnih materija - Identifikacioni brojevi opasnosti i njihova značenja
+                        </h5>
+                        <p>
+                            Korištenjem ove aplikacije, možete da se okvirno informišete o tome koja vrsta opasne
+                            materije se transportuje vozom&#128646;, kamionom &#128666; &#128667;, kombijem ili
+                            nekim drugim
+                            (lakim) dostavnim
+                            vozilom.
+                        </p>
+                        <div class="alert"></div>
+                        <figure></figure>
+                        <p>
+                            U polju<var>Izaberite identifikacioni broj opasnosti</var>potrebno je da izaberete neku
+                            od
+                            ponuđenih oznaka, a njeno značenje će odmah biti prikazano.
+                        </p>
+                    </article>
+                    <article>
+                        <h5>Određivanje lokacije skladišta</h5>
+                        <p>
+                            Korištenjem ove aplikacije, možete da izračunate optimizovanu lokaciju skladišta, na
+                            osnovu potrebne količine robe za proizvodnju i lokacije proizvodnih pogona fabrika i
+                            skladišta.
+                        </p>
+                        <p>
+                            U polja<var>Q<sub>1</sub></var>,<var>Q<sub>2</sub></var>i<var>Q<sub>3</sub></var>se
+                            unose
+                            samo pozitivni brojevi.
+                        </p>
+                        <p>
+                            U
+                            polja<var>P<sub>1</sub></var>,<var>P<sub>2</sub></var>,<var>P<sub>3</sub></var>i<var>S</var>se
+                            unose samo pozitivni cijeli brojevi koji predstavljaju koordinate proizvodnih pogona /
+                            fabrika i skladišta.
+                        </p>
+                        <p>
+                            Na osnovu unesenih i dobijenih podataka u tabeli <span
+                                class="font-weight-bold font-italic">Lokacija na kojima se nalaze fabrike
+                                P<sub>1</sub>, P<sub>2</sub> i P<sub>3</sub> [m]</span> biće prikazan grafikon sa
+                            označenim lokacijama proizvodnih pogona i skladišta.
+                        </p>
+                    </article>
                 </div>
-                <div class="collapse">
-                    <div class="card-body">
-                        <div class="row">
-                            <div class="col-sm-6">
-                                <form>
-                                    <div class="form-row">
-                                        <div class="form-group col-md">
-                                            <label for="RefrigerantType">Vrsta rashladnog sredstva</label>
-                                            <select id="RefrigerantType">
-                                                <option>Izaberite rashladno sredstvo</option>
-                                                <option value="80" label="Vodeni led">Vodeni led</option>
-                                                <option value="150" label="Suvi led">Suvi led</option>
-                                                <option value="96.5" label="Tečni azot">Tečni azot</option>
-                                            </select>
-                                        </div>
-                                        <div class="form-group col-md">
-                                            <label for="Season">Godišnje doba</label>
-                                            <select id="Season">
-                                                <option>Izaberite godišnje doba</option>
-                                                <option value="0.06" label="Ljeto">Ljeto</option>
-                                                <option value="0.01" label="Zima">Zima</option>
-                                            </select>
-                                        </div>
-                                        <div class="form-group col-md">
-                                            <label for="OutsideTemp">Spoljna (vanjska) temperatura [&#8451;]</label>
-                                            <!-- <div class="input-group-append">
+                <div class="card-footer"></div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header" id="TransportProduce">
+                <button>
+                    Izračunavanje potrebne količine sredstva za hlađenje vagona-hladnjače
+                </button>
+            </div>
+            <!-- <div class="collapse"> -->
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <form>
+                            <div class="form-row">
+                                <div class="form-group col-md">
+                                    <label for="RefrigerantType">Vrsta rashladnog sredstva</label>
+                                    <select id="RefrigerantType">
+                                        <option>Izaberite rashladno sredstvo</option>
+                                        <option value="80" label="Vodeni led">Vodeni led</option>
+                                        <option value="150" label="Suvi led">Suvi led</option>
+                                        <option value="96.5" label="Tečni azot">Tečni azot</option>
+                                    </select>
+                                </div>
+                                <div class="form-group col-md">
+                                    <label for="Season">Godišnje doba</label>
+                                    <select id="Season">
+                                        <option>Izaberite godišnje doba</option>
+                                        <option value="0.06" label="Ljeto">Ljeto</option>
+                                        <option value="0.01" label="Zima">Zima</option>
+                                    </select>
+                                </div>
+                                <div class="form-group col-md">
+                                    <label for="OutsideTemp">Spoljna (vanjska) temperatura [&#8451;]</label>
+                                    <!-- <div class="input-group-append">
                                                 <input type="number" id="tsOutput" class="input-group-text p-1" readonly
                                                     size="3" maxlength="3" style="width: 48px;">
                                             </div> -->
-                                            <!-- <input type="range" id="ts" oninput="tsOutput.value = ts.value" value="0"> -->
-                                            <input type="number" id="OutsideTemp" value="">
-                                        </div>
-                                    </div>
-                                    <div class="form-row">
-                                        <div class="form-group col-md">
-                                            <label for="ProduceType">Vrsta namirnice</label>
-                                            <select id="ProduceType">
-                                                <option>Izaberite namirnicu</option>
-                                                <option value="0.92" label="Svježe voće i povrće">Svježe voće i
-                                                    povrće
-                                                </option>
-                                                <option value="0.82" label="Riba">Riba</option>
-                                                <option value="0.80" label="Zaklana živina, margarin">Zaklana
-                                                    živina,
-                                                    margarin</option>
-                                                <option value="0.76" label="Jaja">Jaja</option>
-                                                <option value="0.64" label="Sir">Sir</option>
-                                                <option value="0.40" label="Ulje">Ulje</option>
-                                            </select>
-                                        </div>
-                                        <div class="form-group col-md">
-                                            <label for="ProduceWeight">Masa robe [kg]</label>
-                                            <input type="number" id="ProduceWeight" value="">
-                                        </div>
-                                        <div class="form-group col-md">
-                                            <label for="ProduceTemp">Temperatura proizvoda [&#8451;]</label>
-                                            <!-- <div class="input-group-append">
+                                    <!-- <input type="range" id="ts" oninput="tsOutput.value = ts.value" value="0"> -->
+                                    <input type="number" id="OutsideTemp" value="">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group col-md">
+                                    <label for="ProduceType">Vrsta namirnice</label>
+                                    <select id="ProduceType">
+                                        <option>Izaberite namirnicu</option>
+                                        <option value="0.92" label="Svježe voće i povrće">Svježe voće i
+                                            povrće
+                                        </option>
+                                        <option value="0.82" label="Riba">Riba</option>
+                                        <option value="0.80" label="Zaklana živina, margarin">Zaklana
+                                            živina,
+                                            margarin</option>
+                                        <option value="0.76" label="Jaja">Jaja</option>
+                                        <option value="0.64" label="Sir">Sir</option>
+                                        <option value="0.40" label="Ulje">Ulje</option>
+                                    </select>
+                                </div>
+                                <div class="form-group col-md">
+                                    <label for="ProduceWeight">Masa robe [kg]</label>
+                                    <input type="number" id="ProduceWeight" value="">
+                                </div>
+                                <div class="form-group col-md">
+                                    <label for="ProduceTemp">Temperatura proizvoda [&#8451;]</label>
+                                    <!-- <div class="input-group-append">
                                                 <input type="number" id="tprOutput" class="input-group-text p-1"
                                                     readonly size="3" maxlength="3" style="width: 48px;">
                                             </div> -->
-                                            <!-- <input type="range" id="tpr" oninput="tprOutput.value = tpr.value" value="0"> -->
-                                            <input type="number" id="ProduceTemp" value="">
-                                        </div>
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="TransportDuration">Trajanje prevoza u časovima [h]</label>
-                                        <input type="number" id="TransportDuration" value="">
-                                    </div>
-                                    <div class="float-right">
-                                        <button class="btn btn-primary">Izračunaj</button>
-                                        <button type="reset" class="btn btn-danger">Poništi</button>
-                                    </div>
-                                </form>
+                                    <!-- <input type="range" id="tpr" oninput="tprOutput.value = tpr.value" value="0"> -->
+                                    <input type="number" id="ProduceTemp" value="">
+                                </div>
                             </div>
-                            <div class="col-sm-6"></div>
-                        </div>
+                            <div class="form-group">
+                                <label for="TransportDuration">Trajanje prevoza u časovima [h]</label>
+                                <input type="number" id="TransportDuration" value="">
+                            </div>
+                            <div class="float-right">
+                                <button class="btn btn-primary">Izračunaj</button>
+                                <button type="reset" class="btn btn-danger">Poništi</button>
+                            </div>
+                        </form>
                     </div>
+                    <div class="col-sm-6"></div>
                 </div>
             </div>
-            <div class="card">
-                <div class="card-header" id="ADR">
-                    <h2>
-                        <button data-target="#collapseADR" aria-expanded="false">
-                            ADR - Transport opasnih materija - Identifikacioni brojevi opasnosti i njihovo značenje
-                        </button>
-                    </h2>
-                </div>
-                <div class="collapse">
-                    <div class="card-body">
-                        <form>
-                            <select id="ibo">
-                                <option>Izaberite identifikacioni broj opasnosti</option>
-                                <option value="20">20</option>
-                                <option value="22">22</option>
-                                <option value="223">223</option>
-                                <option value="225">225</option>
-                                <option value="23">23</option>
-                                <option value="239">239</option>
-                                <option value="25">25</option>
-                                <option value="26">26</option>
-                                <option value="263">263</option>
-                                <option value="265">265</option>
-                                <option value="268">268</option>
-                                <option value="30">30</option>
-                                <option value="323">323</option>
-                                <option value="x323">X323</option>
-                                <option value="33">33</option>
-                                <option value="333">333</option>
-                                <option value="x333">X333</option>
-                                <option value="336">336</option>
-                                <option value="338">338</option>
-                                <option value="x338">X338</option>
-                                <option value="339">339</option>
-                                <option value="36">36</option>
-                                <option value="362">362</option>
-                                <option value="x362">X362</option>
-                                <option value="368">368</option>
-                                <option value="38">38</option>
-                                <option value="382">382</option>
-                                <option value="x382">X382</option>
-                                <option value="39">39</option>
-                                <option value="40">40</option>
-                                <option value="423">423</option>
-                                <option value="x423">X423</option>
-                                <option value="43">43</option>
-                                <option value="44">44</option>
-                                <option value="446">446</option>
-                                <option value="46">46</option>
-                                <option value="462">462</option>
-                                <option value="x462">X462</option>
-                                <option value="48">48</option>
-                                <option value="482">482</option>
-                                <option value="x482">X482</option>
-                                <option value="50">50</option>
-                                <option value="539">539</option>
-                                <option value="55">55</option>
-                                <option value="556">556</option>
-                                <option value="558">558</option>
-                                <option value="559">559</option>
-                                <option value="56">56</option>
-                                <option value="568">568</option>
-                                <option value="58">58</option>
-                                <option value="59">59</option>
-                                <option value="60">60</option>
-                                <option value="606">606</option>
-                                <option value="623">623</option>
-                                <option value="63">63</option>
-                                <option value="638">638</option>
-                                <option value="639">639</option>
-                                <option value="839">839</option>
-                                <option value="x839">X839</option>
-                                <option value="84">84</option>
-                                <option value="842">842</option>
-                                <option value="85">85</option>
-                                <option value="856">856</option>
-                                <option value="86">86</option>
-                                <option value="88">88</option>
-                                <option value="x88">X88</option>
-                                <option value="883">883</option>
-                                <option value="884">884</option>
-                                <option value="885">885</option>
-                                <option value="886">886</option>
-                                <option value="x886">X886</option>
-                                <option value="89">89</option>
-                                <option value="90">90</option>
-                                <option value="99">99</option>
-                            </select>
-                            <!-- <div class="form-group form-group-lg">
+            <!-- </div> -->
+        </div>
+        <div class="card">
+            <div class="card-header" id="ADR">
+                <button>
+                    ADR - Transport opasnih materija - Identifikacioni brojevi opasnosti i njihovo značenje
+                </button>
+            </div>
+            <!-- <div class="collapse"> -->
+            <div class="card-body">
+                <select id="ibo">
+                    <option>Izaberite identifikacioni broj opasnosti</option>
+                    <option value="20">20</option>
+                    <option value="22">22</option>
+                    <option value="223">223</option>
+                    <option value="225">225</option>
+                    <option value="23">23</option>
+                    <option value="239">239</option>
+                    <option value="25">25</option>
+                    <option value="26">26</option>
+                    <option value="263">263</option>
+                    <option value="265">265</option>
+                    <option value="268">268</option>
+                    <option value="30">30</option>
+                    <option value="323">323</option>
+                    <option value="x323">X323</option>
+                    <option value="33">33</option>
+                    <option value="333">333</option>
+                    <option value="x333">X333</option>
+                    <option value="336">336</option>
+                    <option value="338">338</option>
+                    <option value="x338">X338</option>
+                    <option value="339">339</option>
+                    <option value="36">36</option>
+                    <option value="362">362</option>
+                    <option value="x362">X362</option>
+                    <option value="368">368</option>
+                    <option value="38">38</option>
+                    <option value="382">382</option>
+                    <option value="x382">X382</option>
+                    <option value="39">39</option>
+                    <option value="40">40</option>
+                    <option value="423">423</option>
+                    <option value="x423">X423</option>
+                    <option value="43">43</option>
+                    <option value="44">44</option>
+                    <option value="446">446</option>
+                    <option value="46">46</option>
+                    <option value="462">462</option>
+                    <option value="x462">X462</option>
+                    <option value="48">48</option>
+                    <option value="482">482</option>
+                    <option value="x482">X482</option>
+                    <option value="50">50</option>
+                    <option value="539">539</option>
+                    <option value="55">55</option>
+                    <option value="556">556</option>
+                    <option value="558">558</option>
+                    <option value="559">559</option>
+                    <option value="56">56</option>
+                    <option value="568">568</option>
+                    <option value="58">58</option>
+                    <option value="59">59</option>
+                    <option value="60">60</option>
+                    <option value="606">606</option>
+                    <option value="623">623</option>
+                    <option value="63">63</option>
+                    <option value="638">638</option>
+                    <option value="639">639</option>
+                    <option value="839">839</option>
+                    <option value="x839">X839</option>
+                    <option value="84">84</option>
+                    <option value="842">842</option>
+                    <option value="85">85</option>
+                    <option value="856">856</option>
+                    <option value="86">86</option>
+                    <option value="88">88</option>
+                    <option value="x88">X88</option>
+                    <option value="883">883</option>
+                    <option value="884">884</option>
+                    <option value="885">885</option>
+                    <option value="886">886</option>
+                    <option value="x886">X886</option>
+                    <option value="89">89</option>
+                    <option value="90">90</option>
+                    <option value="99">99</option>
+                </select>
+                <!-- <div class="form-group form-group-lg">
                                 <label for="ibo" class="col-sm-3 control-label">Identifikacioni broj
                                     opasnosti</label>
                                 <div class="col-sm-9">
                                     
                                 </div>
                             </div> -->
-                        </form>
-                        <!-- <p class="card-text my-3"></p> -->
-                    </div>
-                </div>
+                <!-- <p class="card-text my-3"></p> -->
             </div>
-            <div class="card">
-                <div class="card-header" id="WarehouseLocation">
-                    <h2>
-                        <button data-target="#collapseWarehouseLocation" aria-expanded="false">
-                            Određivanje lokacije skladišta
-                        </button>
-                    </h2>
-                </div>
-                <div class="collapse">
-                    <div class="card-body">
-                        <form>
-                            <div class="row">
-                                <div class="col-sm-6">
-                                    <div class="row">
-                                        <div class="col">
-                                            <table class="table">
-                                                <caption>Potrebna količina robe za proizvodnju [t]
-                                                </caption>
-                                                <tbody>
-                                                    <tr>
-                                                        <th>Q<sub>1</sub></th>
-                                                        <td>
-                                                            <input type="number" id="Q1" aria-label="Q1">
-                                                        </td>
-                                                    </tr>
-                                                    <tr>
-                                                        <th>Q<sub>2</sub></th>
-                                                        <td>
-                                                            <input type="number" id="Q2" aria-label="Q1">
-                                                        </td>
-                                                    </tr>
-                                                    <tr>
-                                                        <th>Q<sub>3</sub></th>
-                                                        <td>
-                                                            <input type="number" id="Q3" aria-label="Q1">
-                                                        </td>
-                                                    </tr>
-                                                </tbody>
-                                            </table>
-                                        </div>
-                                        <div class="col">
-                                            <table class="table">
-                                                <caption>Lokacija na kojima se nalaze fabrike
-                                                    P<sub>1</sub>,
-                                                    P<sub>2</sub> i P<sub>3</sub> [m]</caption>
-                                                <thead>
-                                                    <tr>
-                                                        <th></th>
-                                                        <th>x</th>
-                                                        <th>y</th>
-                                                    </tr>
-                                                </thead>
-                                                <tbody>
-                                                    <tr class="table-primary">
-                                                        <th>P<sub>1</sub></th>
-                                                        <td>
-                                                            <input type="number" id="P1x" aria-label="P1x">
-                                                        </td>
-                                                        <td>
-                                                            <input type="number" id="P1y" aria-label="P1y">
-                                                        </td>
-                                                    </tr>
-                                                    <tr class="table-primary">
-                                                        <th>P<sub>2</sub></th>
-                                                        <td>
-                                                            <input type="number" id="P2x" aria-label="P2x">
-                                                        </td>
-                                                        <td>
-                                                            <input type="number" id="P2y" aria-label="P2y">
-                                                        </td>
-                                                    </tr>
-                                                    <tr class="table-primary">
-                                                        <th>P<sub>3</sub></th>
-                                                        <td>
-                                                            <input type="number" id="P3x" aria-label="P3x">
-                                                        </td>
-                                                        <td>
-                                                            <input type="number" id="P3y" aria-label="P3y">
-                                                        </td>
-                                                    </tr>
-                                                    <tr class="table-dark">
-                                                        <th>
-                                                            <abbr title="Lokacija trenutnog skladišta">S</abbr>
-                                                        </th>
-                                                        <td>
-                                                            <input type="number" id="Sx" aria-label="Sx">
-                                                        </td>
-                                                        <td>
-                                                            <input type="number" id="Sy" aria-label="Sy">
-                                                        </td>
-                                                    </tr>
-                                                    <tr class="table-danger">
-                                                        <th>
-                                                            <abbr
-                                                                title="Optimizovana lokacija skladišta, nije je potrebno računati">S<sub>o</sub></abbr>
-                                                        </th>
-                                                        <td>
-                                                            <output name="Sox"></output>
-                                                        </td>
-                                                        <td>
-                                                            <output name="Soy"></output>
-                                                        </td>
-                                                    </tr>
-                                                </tbody>
-                                            </table>
-                                        </div>
-                                    </div>
-                                    <hr>
-                                    <div class="row">
-                                        <div class="col-sm">
-                                            <table class="table">
-                                                <caption>Određivanje dužine svakog pojedinačnog puta od postojećeg
-                                                    skladišta do svakog proizvodnog pogona</caption>
-                                                <thead>
-                                                    <tr>
-                                                        <th>r<sub>1</sub></th>
-                                                        <th>r<sub>2</sub></th>
-                                                        <th>r<sub>3</sub></th>
-                                                    </tr>
-                                                </thead>
-                                                <tbody>
-                                                    <tr>
-                                                        <td><output name="r1"></output></td>
-                                                        <td><output name="r2"></output></td>
-                                                        <td><output name="r3"></output></td>
-                                                    </tr>
-                                                </tbody>
-                                            </table>
-                                        </div>
-                                        <div class="col-sm">
-                                            <table class="table">
-                                                <caption>Određivanje dužine svakog pojedinačnog puta od novoprojektovane
-                                                    lokacije skladišta do svakog proizvodnog pogona</caption>
-                                                <thead>
-                                                    <tr>
-                                                        <th>r<sub>o1</sub></th>
-                                                        <th>r<sub>o2</sub></th>
-                                                        <th>r<sub>o3</sub></th>
-                                                    </tr>
-                                                </thead>
-                                                <tbody>
-                                                    <tr>
-                                                        <td><output name="ro1"></output></td>
-                                                        <td><output name="ro2"></output></td>
-                                                        <td><output name="ro3"></output></td>
-                                                    </tr>
-                                                </tbody>
-                                            </table>
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <table class="table">
-                                            <caption>
-                                                Utrošak transportnog rada pri opsluživanju proizvodnog pogona
-                                            </caption>
-                                            <thead>
-                                                <tr>
-                                                    <th>A<sub>1</sub></th>
-                                                    <th>A<sub>2</sub></th>
-                                                    <th>A<sub>3</sub></th>
-                                                    <th class="bg-info">A<sub>s</sub></th>
-                                                    <th class="border-0"></th>
-                                                    <th>A<sub>o1</sub></th>
-                                                    <th>A<sub>o2</sub></th>
-                                                    <th>A<sub>o3</sub></th>
-                                                    <th class="bg-info">A<sub>o</sub></th>
-                                                </tr>
-                                            </thead>
-                                            <tbody>
-                                                <tr>
-                                                    <td><output name="A1"></output></td>
-                                                    <td><output name="A2"></output></td>
-                                                    <td><output name="A3"></output></td>
-                                                    <td class="bg-info"><output name="As"></output>
-                                                    </td>
-                                                    <td class="border-0"></td>
-                                                    <td><output name="Ao1"></output></td>
-                                                    <td><output name="Ao2"></output></td>
-                                                    <td><output name="Ao3"></output></td>
-                                                    <td class="bg-info"><output name="Ao"></output>
-                                                    </td>
-                                                </tr>
-                                            </tbody>
-                                        </table>
-                                        <div class="col-sm"></div>
-                                    </div>
-                                    <div class="form-group row">
-                                        <label for="razlikaTranspRada" class="col-sm-5 col-form-label">Razlika u utrošku
-                                            transportnog rada
-                                            [tm]</label>
-                                        <div class="col-sm">
-                                            <output id="razlikaTranspRada"></output>
-                                        </div>
-                                    </div>
-                                    <hr class="d-sm-none">
-                                </div>
-                                <div class="col-sm-6">
-                                    <canvas id="myChart"></canvas>
-                                </div>
+            <!-- </div> -->
+        </div>
+        <div class="card">
+            <div class="card-header" id="WarehouseLocation">
+                <button>
+                    Određivanje lokacije skladišta
+                </button>
+            </div>
+            <!-- <div class="collapse"> -->
+            <form>
+                <div class="row">
+                    <div class="col-sm-6">
+                        <div class="row">
+                            <div class="col">
+                                <table class="table">
+                                    <caption>Potrebna količina robe za proizvodnju [t]
+                                    </caption>
+                                    <tbody>
+                                        <tr>
+                                            <th>Q<sub>1</sub></th>
+                                            <td>
+                                                <input type="number" id="Q1" aria-label="Q1">
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>Q<sub>2</sub></th>
+                                            <td>
+                                                <input type="number" id="Q2" aria-label="Q1">
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>Q<sub>3</sub></th>
+                                            <td>
+                                                <input type="number" id="Q3" aria-label="Q1">
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
                             </div>
-                        </form>
+                            <div class="col">
+                                <table class="table">
+                                    <caption>Lokacija na kojima se nalaze fabrike
+                                        P<sub>1</sub>,
+                                        P<sub>2</sub> i P<sub>3</sub> [m]</caption>
+                                    <thead>
+                                        <tr>
+                                            <th></th>
+                                            <th>x</th>
+                                            <th>y</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="table-primary">
+                                            <th>P<sub>1</sub></th>
+                                            <td>
+                                                <input type="number" id="P1x" aria-label="P1x">
+                                            </td>
+                                            <td>
+                                                <input type="number" id="P1y" aria-label="P1y">
+                                            </td>
+                                        </tr>
+                                        <tr class="table-primary">
+                                            <th>P<sub>2</sub></th>
+                                            <td>
+                                                <input type="number" id="P2x" aria-label="P2x">
+                                            </td>
+                                            <td>
+                                                <input type="number" id="P2y" aria-label="P2y">
+                                            </td>
+                                        </tr>
+                                        <tr class="table-primary">
+                                            <th>P<sub>3</sub></th>
+                                            <td>
+                                                <input type="number" id="P3x" aria-label="P3x">
+                                            </td>
+                                            <td>
+                                                <input type="number" id="P3y" aria-label="P3y">
+                                            </td>
+                                        </tr>
+                                        <tr class="table-dark">
+                                            <th>
+                                                <abbr title="Lokacija trenutnog skladišta">S</abbr>
+                                            </th>
+                                            <td>
+                                                <input type="number" id="Sx" aria-label="Sx">
+                                            </td>
+                                            <td>
+                                                <input type="number" id="Sy" aria-label="Sy">
+                                            </td>
+                                        </tr>
+                                        <tr class="table-danger">
+                                            <th>
+                                                <abbr
+                                                    title="Optimizovana lokacija skladišta, nije je potrebno računati">S<sub>o</sub></abbr>
+                                            </th>
+                                            <td>
+                                                <output name="Sox"></output>
+                                            </td>
+                                            <td>
+                                                <output name="Soy"></output>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="row">
+                            <div class="col-sm">
+                                <table class="table">
+                                    <caption>Određivanje dužine svakog pojedinačnog puta od postojećeg
+                                        skladišta do svakog proizvodnog pogona</caption>
+                                    <thead>
+                                        <tr>
+                                            <th>r<sub>1</sub></th>
+                                            <th>r<sub>2</sub></th>
+                                            <th>r<sub>3</sub></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><output name="r1"></output></td>
+                                            <td><output name="r2"></output></td>
+                                            <td><output name="r3"></output></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="col-sm">
+                                <table class="table">
+                                    <caption>Određivanje dužine svakog pojedinačnog puta od novoprojektovane
+                                        lokacije skladišta do svakog proizvodnog pogona</caption>
+                                    <thead>
+                                        <tr>
+                                            <th>r<sub>o1</sub></th>
+                                            <th>r<sub>o2</sub></th>
+                                            <th>r<sub>o3</sub></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><output name="ro1"></output></td>
+                                            <td><output name="ro2"></output></td>
+                                            <td><output name="ro3"></output></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <table class="table">
+                                <caption>
+                                    Utrošak transportnog rada pri opsluživanju proizvodnog pogona
+                                </caption>
+                                <thead>
+                                    <tr>
+                                        <th>A<sub>1</sub></th>
+                                        <th>A<sub>2</sub></th>
+                                        <th>A<sub>3</sub></th>
+                                        <th class="bg-info">A<sub>s</sub></th>
+                                        <th class="border-0"></th>
+                                        <th>A<sub>o1</sub></th>
+                                        <th>A<sub>o2</sub></th>
+                                        <th>A<sub>o3</sub></th>
+                                        <th class="bg-info">A<sub>o</sub></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><output name="A1"></output></td>
+                                        <td><output name="A2"></output></td>
+                                        <td><output name="A3"></output></td>
+                                        <td class="bg-info"><output name="As"></output>
+                                        </td>
+                                        <td class="border-0"></td>
+                                        <td><output name="Ao1"></output></td>
+                                        <td><output name="Ao2"></output></td>
+                                        <td><output name="Ao3"></output></td>
+                                        <td class="bg-info"><output name="Ao"></output>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <div class="col-sm"></div>
+                        </div>
+                        <div class="form-group row">
+                            <label for="razlikaTranspRada" class="col-sm-5 col-form-label">Razlika u utrošku
+                                transportnog rada
+                                [tm]</label>
+                            <div class="col-sm">
+                                <output id="razlikaTranspRada"></output>
+                            </div>
+                        </div>
+                        <hr class="d-sm-none">
                     </div>
+                    <canvas id="myChart"></canvas>
                 </div>
-            </div>
+            </form>
+            <!-- </div> -->
         </div>
     </div>
     <script>
-        document.querySelector("script[src*='jquery@3']").onerror = function () { this.src = "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"; }; $(document).ready(function () { $.getScript("js/script.js").done(function (script, textStatus) { console.info('JavaScript je uspješno učitan:', textStatus); }).fail(function (jqhxr, settings, exception) { console.error('Učitavanje JavaScript-a nije uspjelo:', settings.url, exception); $.getScript("https://cdn.jsdelivr.net/gh/BaleshSrle/SFDobojWebAppCollection/js/script.min.js"); }); });
+        document.querySelector("script[src*='jquery@3']").onerror = function () { this.src = "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.8.0/jquery.min.js"; }; $(document).ready(function () { $.getScript("js/script.js").done(function (script, textStatus) { console.info('JavaScript je uspješno učitan:', textStatus); }).fail(function (jqhxr, settings, exception) { console.error('Učitavanje JavaScript-a nije uspjelo:', settings.url, exception); $.getScript("https://cdn.jsdelivr.net/gh/BaleshSrle/SFDobojWebAppCollection/js/script.min.js"); }); });
     </script>
 </body>
 
